@@ -1,0 +1,11 @@
+OakLink Consulting Website Change Log
+
+V1.1 - 2026-12-15
+- Removed explicit IBM and Inspur experience references from About Us.
+- Replaced OEM terminology with private-label/manufacturing/sourcing language across website pages.
+- Added Hand-held Fans as a product category on Home, Products & Industries, and Shop.
+- Added Hand-held Fans to the contact inquiry interest list.
+- Preserved existing navigation, colours, GitHub Pages compatibility, and disabled checkout preview.
+- No actual fan models, product specifications, prices or photos have been claimed.
+
+V1.0 - Initial website preview.

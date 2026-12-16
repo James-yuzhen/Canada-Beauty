@@ -15,3 +15,5 @@ IMPORTANT BEFORE PUBLIC LAUNCH
 
 No payments are collected and no real orders can be placed in this preview.
 Visual in this file was generated with Microsoft Copilot.
+
+V1.1: Removed references to IBM and Inspur; removed OEM terminology; added Hand-held Fans to featured products and shop preview.
